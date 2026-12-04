@@ -47,6 +47,18 @@ Claude est l'encadrant et le binôme de Belvin, étudiant en 1re année d'inform
   `StatoAccesso`, `Esito`, `ModalitaArrivo`, `TipoBox`, `StatoBox`, `Turno`
 - Règles : un médecin suit au maximum 3 patients ; un box accueille un seul patient ;
   un patient avec un accès en cours ne peut pas être supprimé. Violations → exceptions du package `exception`.
+  
+## Persistance (décision du 3 décembre)
+
+  Deux mécanismes, deux rôles distincts :
+  - **SQLite** (package `dao`) : stockage principal, mis à jour à chaque opération.
+  - **Sérialisation** (exigée par le prof) : backup complet de tout l'état en un fichier `.dat`,
+  via le menu *File → Esporta backup / Importa backup*.
+  - Le modèle implémente `Serializable` avec `serialVersionUID = 1L`.
+  - Le record `ArchivioDati` regroupe patients, personnel, box, file, accès en cours et terminés,
+    écrits en un seul `writeObject` pour conserver les références partagées.
+  - `BackupService.esporta(ArchivioDati, Path)` et `importa(Path)` lèvent `PersistenzaException`.
+  - La désérialisation ne passe pas par les constructeurs : ne relire que nos propres backups.
 
 ## Feuille de route (sprints d'une semaine)
 
@@ -55,7 +67,7 @@ Claude est l'encadrant et le binôme de Belvin, étudiant en 1re année d'inform
 | 0 | 17–23 nov | Setup, Git, diagramme des classes — **en cours de clôture** |
 | 1 | 24–30 nov | Modèle métier + exceptions + tests |
 | 2 | 1–7 déc | `ProntoSoccorso`, coda prioritaire, alertes d'attente + tests |
-| 3 | 8–14 déc | Persistance SQLite, DAO, données de démo |
+| 3 | 8–14 déc | Sérialisation (backup .dat), puis persistance SQLite, DAO, données de démo |
 | 4 | 15–21 déc | Interface 1 : menu, dashboard, pazienti |
 | 5 | 22–28 déc | Interface 2 : personale, box, nuovo accesso |
 | — | 29 déc–1er jan | Tampon |

@@ -1,8 +1,10 @@
 
 package it.urgence.model;
 
+import com.fasterxml.jackson.annotation.JsonIdentityInfo;
+import com.fasterxml.jackson.annotation.ObjectIdGenerators;
 import it.urgence.exception.DatiNonValidiException;
-import it.urgence.exception.UrgenceFlowException;
+import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.Period;
 import java.util.Objects;
@@ -11,13 +13,18 @@ import java.util.Objects;
  *
  * @author belvinlabs
  */
-public abstract class Persona {
-    private final String codiceFiscale;
+@JsonIdentityInfo(generator = ObjectIdGenerators.IntSequenceGenerator.class, property = "@id")
+public abstract class Persona implements  Serializable{
+    private static final long serialVersionUID = 1L;
+    private final String codiceFiscale ;
     private String nome;
     private String cognome;
     private LocalDate dataNascita;
     private String telefono;
 
+    public Persona(){
+        this.codiceFiscale="";
+    }
     protected Persona(String codiceFiscale, String nome, String cognome, LocalDate dataNascita,String telefono) throws DatiNonValidiException{
         
         if (codiceFiscale == null || codiceFiscale.isBlank()) {

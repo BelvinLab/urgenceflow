@@ -18,6 +18,7 @@ public class Infermiere extends Personale {
 
    
 
+    public Infermiere(){}
     public Infermiere(String area, String matricola, Turno turno, String codiceFiscale, String nome, String cognome, LocalDate dataNascita, String telefono) throws  DatiNonValidiException{
         super(matricola, turno, codiceFiscale, nome, cognome, dataNascita, telefono);
         if (area == null) {

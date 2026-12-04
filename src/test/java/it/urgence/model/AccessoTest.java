@@ -121,7 +121,7 @@ class AccessoTest {
     @Test
     void nonSiPuoRivalutareUnAccessoConcluso() throws UrgenceFlowException {
         Accesso a = creaAccesso(CodiceTriage.VERDE, 0);
-        a.prendiInCarico(box, medico);
+        a.prendiInCarico(box, medico,LocalDateTime.now());
         a.dimetti(Esito.DOMICILIO);
 
         assertThrows(StatoAccessoNonValidoException.class,
@@ -134,7 +134,7 @@ class AccessoTest {
     void prendereInCaricoAssegnaBoxEMedico() throws UrgenceFlowException {
         Accesso a = creaAccesso(CodiceTriage.AZZURRO, 0);
 
-        a.prendiInCarico(box, medico);
+        a.prendiInCarico(box, medico,LocalDateTime.now());
 
         assertEquals(StatoAccesso.IN_CARICO, a.getStato());
         assertEquals(box, a.getBox());
@@ -144,9 +144,9 @@ class AccessoTest {
     @Test
     void prendereInCaricoDueVolteVieneRifiutato() throws UrgenceFlowException {
         Accesso a = creaAccesso(CodiceTriage.AZZURRO, 0);
-        a.prendiInCarico(box, medico);
+        a.prendiInCarico(box, medico,LocalDateTime.now());
 
-        assertThrows(StatoAccessoNonValidoException.class, () -> a.prendiInCarico(box, medico));
+        assertThrows(StatoAccessoNonValidoException.class, () -> a.prendiInCarico(box, medico,LocalDateTime.now()));
     }
 
     @Test
@@ -159,7 +159,7 @@ class AccessoTest {
     @Test
     void dimettereConcludeLAccessoERegistraLEsito() throws UrgenceFlowException {
         Accesso a = creaAccesso(CodiceTriage.AZZURRO, 0);
-        a.prendiInCarico(box, medico);
+        a.prendiInCarico(box, medico,LocalDateTime.now());
 
         a.dimetti(Esito.RICOVERO);
 
@@ -200,7 +200,7 @@ class AccessoTest {
     @Test
     void unPazienteGiaInCaricoNonEInRitardo() throws UrgenceFlowException {
         Accesso a = creaAccesso(CodiceTriage.ARANCIONE, 0);
-        a.prendiInCarico(box, medico);
+        a.prendiInCarico(box, medico,LocalDateTime.now());
 
         assertFalse(a.isOltreAttesaMassima(ORE_10.plusMinutes(60)));
     }

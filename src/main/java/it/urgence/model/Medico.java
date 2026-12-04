@@ -6,6 +6,7 @@ package it.urgence.model;
 
 import it.urgence.exception.DatiNonValidiException;
 import it.urgence.exception.MedicoNonDisponibileException;
+import it.urgence.model.enums.StatoAccesso;
 import it.urgence.model.enums.Turno;
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -20,6 +21,7 @@ public class Medico extends Personale{
     private int maxPazienti=3;
     private List<Accesso> accessiInCarico;
 
+    public Medico(){}
     public Medico(String specializzazione, String matricola, Turno turno, String codiceFiscale, String nome, String cognome, LocalDate dataNascita, String telefono) throws DatiNonValidiException{
         super(matricola, turno, codiceFiscale, nome, cognome, dataNascita, telefono);
         if (specializzazione == null) {
@@ -34,9 +36,12 @@ public class Medico extends Personale{
         return this.maxPazienti>0;
     }
     
-    public void assegna(Accesso accesso) throws MedicoNonDisponibileException{
+    public void assegna(Accesso accesso) throws MedicoNonDisponibileException,IllegalStateException{
         if (!this.isDisponibile()) {
             throw  new MedicoNonDisponibileException(this);
+        }
+        if (accesso.getStato()==StatoAccesso.CONCLUSO || accesso.getStato()==StatoAccesso.IN_CARICO) {
+            throw  new IllegalStateException("Accesso già preso in carico");
         }
         this.accessiInCarico.add(accesso);
         maxPazienti--;

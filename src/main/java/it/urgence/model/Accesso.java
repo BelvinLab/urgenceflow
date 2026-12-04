@@ -4,6 +4,8 @@
  */
 package it.urgence.model;
 
+import com.fasterxml.jackson.annotation.JsonIdentityInfo;
+import com.fasterxml.jackson.annotation.ObjectIdGenerators;
 import it.urgence.exception.DatiNonValidiException;
 import it.urgence.exception.StatoAccessoNonValidoException;
 import it.urgence.model.enums.CodiceTriage;
@@ -19,7 +21,9 @@ import java.util.List;
  *
  * @author belvinlabs
  */
-public class Accesso implements Comparable<Accesso>{
+
+@JsonIdentityInfo(generator = ObjectIdGenerators.IntSequenceGenerator.class, property = "@idAccesso", scope = Accesso.class)
+public class Accesso implements Comparable<Accesso> {
     
     private int id;
     private Paziente paziente;
@@ -36,6 +40,7 @@ public class Accesso implements Comparable<Accesso>{
     private Esito esito;
     private List<VariazioneTriage> storicoTriage;
 
+    public Accesso(){}
     public Accesso(CodiceTriage codice,Paziente paziente,LocalDateTime arrivo,ModalitaArrivo modalitaArrivo,String sintomo) throws DatiNonValidiException{
         this.codice=codice;
         this.paziente=paziente;
@@ -57,6 +62,13 @@ public class Accesso implements Comparable<Accesso>{
     
     
     
+    public void assegnaId(int id){
+        this.id=id;
+    }
+    
+    public int getId(){
+        return this.id;
+    }
     public StatoAccesso getStato(){
         return this.stato;
     }
@@ -75,7 +87,7 @@ public class Accesso implements Comparable<Accesso>{
         
     }
     
-    public  void prendiInCarico(Box box , Medico medico) throws StatoAccessoNonValidoException{
+    public  void prendiInCarico(Box box , Medico medico,LocalDateTime ora) throws StatoAccessoNonValidoException{
         if (this.stato==StatoAccesso.CONCLUSO) {
             throw new  StatoAccessoNonValidoException(this,"Si tratta di un'accesso già concluso");
         }else if (this.stato == StatoAccesso.IN_CARICO) {
@@ -85,8 +97,9 @@ public class Accesso implements Comparable<Accesso>{
             
             this.box=box;
             this.medico=medico;
-            this.presaInCarico=LocalDateTime.now();
+            this.presaInCarico=ora;
             this.stato=StatoAccesso.IN_CARICO;
+            
         
     }
     
@@ -108,6 +121,10 @@ public class Accesso implements Comparable<Accesso>{
         long minuti = ChronoUnit.MINUTES.between(arrivo, ora);
         return minuti;
         
+    }
+    
+    public long getMinutiDiRitardo(LocalDateTime ora){
+        return Math.max(0,getAttesaMinuti(ora) - codice.getAttesaMassima());
     }
     
     public boolean isOltreAttesaMassima(LocalDateTime ora) {

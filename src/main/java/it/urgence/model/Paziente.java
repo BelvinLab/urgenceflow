@@ -21,6 +21,8 @@ public class Paziente extends Persona{
     private String indirizzo;
     private List<Accesso> storicoAccessi;
 
+    
+    public Paziente(){}
     public Paziente(char sesso, String indirizzo, String codiceFiscale, String nome, String cognome, LocalDate dataNascita, String telefono) throws DatiNonValidiException{
         super(codiceFiscale, nome, cognome, dataNascita, telefono);
         if (sesso == ' ') {

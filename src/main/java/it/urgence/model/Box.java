@@ -4,18 +4,24 @@ import it.urgence.exception.BoxNonDisponibileException;
 import it.urgence.exception.DatiNonValidiException;
 import it.urgence.model.enums.StatoBox;
 import it.urgence.model.enums.TipoBox;
+import com.fasterxml.jackson.annotation.JsonIdentityInfo;
+import com.fasterxml.jackson.annotation.ObjectIdGenerators;
+import java.io.Serializable;
 
 
 /**
  *
  * @author belvinlabs
  */
+@JsonIdentityInfo(generator = ObjectIdGenerators.IntSequenceGenerator.class, property = "@idBox", scope = Box.class)
 public class Box {
+   
     private String codice;
     private TipoBox tipo;
     private StatoBox stato;
     private Accesso accessoCorrente;
 
+    public Box(){}
     public Box(String codice,TipoBox tipo) throws  DatiNonValidiException{
         if (codice == null) {
             throw new DatiNonValidiException("Il codice box è obligatorio");
