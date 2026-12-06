@@ -1,0 +1,200 @@
+<mxfile host="app.diagrams.net"><diagram id="er" name="Schema E/R"><mxGraphModel dx="1400" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1100" math="0" shadow="0">
+<root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="persona" value="Persona" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="555.0" y="90.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="cf" value="codiceFiscale" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="380.0" y="54.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="nome" value="nome" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="380.0" y="109.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="cognome" value="cognome" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="740.0" y="54.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="nascita" value="dataNascita" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="740.0" y="109.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="tel" value="telefono" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="560.0" y="14.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="paziente" value="Paziente" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="235.0" y="280.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="sesso" value="sesso" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="80.0" y="254.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="indirizzo" value="indirizzo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="80.0" y="314.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="personale" value="Personale" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="815.0" y="280.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="matricola" value="matricola (unica)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="997.0" y="254.0" width="146" height="32" as="geometry"/></mxCell>
+<mxCell id="turno" value="turno" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="1010.0" y="314.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="medico" value="Medico" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="695.0" y="460.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="spec" value="specializzazione" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="520.5" y="424.0" width="139" height="32" as="geometry"/></mxCell>
+<mxCell id="maxp" value="maxPazienti" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="530.0" y="494.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="infermiere" value="Infermiere" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="935.0" y="460.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="area" value="area" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="1100.0" y="464.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="accesso" value="Accesso" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="235.0" y="640.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="id" value="id" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="50.0" y="524.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="arrivo" value="arrivo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="566.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="modalita" value="modalitaArrivo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="48.0" y="608.0" width="124" height="32" as="geometry"/></mxCell>
+<mxCell id="sintomo" value="sintomo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="650.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="note" value="note" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="692.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="presa" value="presaInCarico" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="734.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="dimissione" value="dimissione" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="776.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="esito" value="esito" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="818.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="codtriage" value="codiceTriage" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="420.0" y="544.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="statoacc" value="stato" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="420.0" y="589.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="effettua" value="EFFETTUA" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="230.0" y="448.0" width="140" height="64" as="geometry"/></mxCell>
+<mxCell id="seguito" value="SEGUITO_DA" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="690.0" y="628.0" width="140" height="64" as="geometry"/></mxCell>
+<mxCell id="occupa" value="OCCUPA" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="230.0" y="788.0" width="140" height="64" as="geometry"/></mxCell>
+<mxCell id="box" value="Box" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="235.0" y="940.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="codbox" value="codice" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="70.0" y="904.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="tipo" value="tipo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="70.0" y="946.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="statobox" value="stato" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="70.0" y="988.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="havar" value="HA_VARIAZIONE" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="490.0" y="788.0" width="140" height="64" as="geometry"/></mxCell>
+<mxCell id="variazione" value="VariazioneTriage" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="755.0" y="800.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="quando" value="quando" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="940.0" y="754.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="da" value="da" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="940.0" y="804.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="a" value="a" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="940.0" y="854.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="t_ps" value="(p, s)" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="635.0" y="186.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="t_te" value="(t, e)" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="895.0" y="371.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c1" value="(0,N)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="300.0" y="330.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c2" value="(1,1)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="300.0" y="612.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c3" value="(0,1)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="365.0" y="635.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c4" value="(0,N)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="760.0" y="510.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c5" value="(0,1)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="287.0" y="742.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c6" value="(0,N)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="300.0" y="895.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c7" value="(0,N)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="395.0" y="795.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c8" value="(1,1)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="655.0" y="795.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="n_ext" value="Identificatore esterno: Accesso + quando" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="670.0" y="870.0" width="300" height="20" as="geometry"/></mxCell>
+<mxCell id="titolo" value="UrgenceFlow – Schema E/R" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="30.0" y="18.0" width="260" height="24" as="geometry"/></mxCell>
+<mxCell id="leg1" value="(p, s) = parziale, sovrapposta" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="965.0" y="550.0" width="230" height="20" as="geometry"/></mxCell>
+<mxCell id="leg2" value="(t, e) = totale, esclusiva" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="965.0" y="575.0" width="230" height="20" as="geometry"/></mxCell>
+<mxCell id="e_cf" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="cf" target="persona"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_nome" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="nome" target="persona"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_cognome" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="cognome" target="persona"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_nascita" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="nascita" target="persona"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_tel" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="tel" target="persona"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_sesso" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="sesso" target="paziente"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_indirizzo" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="indirizzo" target="paziente"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_matricola" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="matricola" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_turno" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="turno" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="g1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;endSize=12;html=1;rounded=0;" edge="1" parent="1" source="paziente" target="persona"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="300" y="210"/><mxPoint x="620" y="210"/></Array></mxGeometry></mxCell>
+<mxCell id="g2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;endSize=12;html=1;rounded=0;" edge="1" parent="1" source="personale" target="persona"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="880" y="210"/><mxPoint x="620" y="210"/></Array></mxGeometry></mxCell>
+<mxCell id="e_spec" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="spec" target="medico"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_maxp" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="maxp" target="medico"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_area" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="area" target="infermiere"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="g3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;endSize=12;html=1;rounded=0;" edge="1" parent="1" source="medico" target="personale"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="760" y="395"/><mxPoint x="880" y="395"/></Array></mxGeometry></mxCell>
+<mxCell id="g4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;endSize=12;html=1;rounded=0;" edge="1" parent="1" source="infermiere" target="personale"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1000" y="395"/><mxPoint x="880" y="395"/></Array></mxGeometry></mxCell>
+<mxCell id="e_id" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="id" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_arrivo" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="arrivo" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_modalita" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="modalita" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_sintomo" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="sintomo" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_note" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="note" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_presa" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="presa" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_dimissione" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="dimissione" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_esito" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="esito" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_codtriage" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="codtriage" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_statoacc" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="statoacc" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="paziente" target="effettua"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="effettua" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="accesso" target="seguito"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="seguito" target="medico"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="accesso" target="occupa"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="occupa" target="box"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_codbox" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="codbox" target="box"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_tipo" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="tipo" target="box"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_statobox" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="statobox" target="box"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l7" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="accesso" target="havar"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="400" y="820"/></Array></mxGeometry></mxCell>
+<mxCell id="l8" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="havar" target="variazione"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_quando" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="quando" target="variazione"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_da" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="da" target="variazione"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_a" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a" target="variazione"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram><diagram id="ristrutturato" name="Schema ristrutturato"><mxGraphModel dx="1400" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1100" math="0" shadow="0">
+<root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="paziente" value="Paziente" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="235.0" y="180.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="p_cf" value="codiceFiscale" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="60.0" y="104.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="p_nome" value="nome" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="60.0" y="149.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="p_cognome" value="cognome" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="60.0" y="194.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="p_nascita" value="dataNascita" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="60.0" y="239.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="p_tel" value="telefono" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="240.0" y="84.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="p_sesso" value="sesso" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="420.0" y="124.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="p_indirizzo" value="indirizzo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="420.0" y="174.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="personale" value="Personale" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="815.0" y="200.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="s_cf" value="codiceFiscale" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="640.0" y="94.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="s_nome" value="nome" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="640.0" y="139.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="s_cognome" value="cognome" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="640.0" y="184.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="s_nascita" value="dataNascita" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="640.0" y="229.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="s_tel" value="telefono" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="820.0" y="84.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="s_matricola" value="matricola (unica)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="1037.0" y="79.0" width="146" height="32" as="geometry"/></mxCell>
+<mxCell id="s_turno" value="turno" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="1050.0" y="134.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="s_ruolo" value="ruolo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="1050.0" y="189.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="s_spec" value="specializzazione (0,1)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="1019.0" y="244.0" width="182" height="32" as="geometry"/></mxCell>
+<mxCell id="s_maxp" value="maxPazienti (0,1)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="1037.0" y="299.0" width="146" height="32" as="geometry"/></mxCell>
+<mxCell id="s_area" value="area (0,1)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="1050.0" y="354.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="accesso" value="Accesso" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="235.0" y="580.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="id" value="id" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="50.0" y="464.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="arrivo" value="arrivo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="506.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="modalita" value="modalitaArrivo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="48.0" y="548.0" width="124" height="32" as="geometry"/></mxCell>
+<mxCell id="sintomo" value="sintomo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="590.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="note" value="note (0,1)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="632.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="presa" value="presaInCarico (0,1)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="30.0" y="674.0" width="160" height="32" as="geometry"/></mxCell>
+<mxCell id="dimissione" value="dimissione (0,1)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="40.5" y="716.0" width="139" height="32" as="geometry"/></mxCell>
+<mxCell id="esito" value="esito (0,1)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="50.0" y="758.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="codtriage" value="codiceTriage" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="420.0" y="484.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="statoacc" value="stato" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="420.0" y="529.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="effettua" value="EFFETTUA" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="230.0" y="368.0" width="140" height="64" as="geometry"/></mxCell>
+<mxCell id="seguito" value="SEGUITO_DA" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="810.0" y="568.0" width="140" height="64" as="geometry"/></mxCell>
+<mxCell id="occupa" value="OCCUPA" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="230.0" y="728.0" width="140" height="64" as="geometry"/></mxCell>
+<mxCell id="box" value="Box" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="235.0" y="880.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="codbox" value="codice" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="70.0" y="844.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="tipo" value="tipo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="70.0" y="886.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="statobox" value="stato" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="70.0" y="928.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="havar" value="HA_VARIAZIONE" style="rhombus;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1"><mxGeometry x="490.0" y="728.0" width="140" height="64" as="geometry"/></mxCell>
+<mxCell id="variazione" value="VariazioneTriage" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="755.0" y="740.0" width="130" height="40" as="geometry"/></mxCell>
+<mxCell id="quando" value="quando" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="940.0" y="694.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="da" value="da" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="940.0" y="744.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="a" value="a" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="940.0" y="794.0" width="120" height="32" as="geometry"/></mxCell>
+<mxCell id="c1" value="(0,N)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="300.0" y="230.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c2" value="(1,1)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="300.0" y="552.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c3" value="(0,1)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="365.0" y="575.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c4" value="(0,N)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="880.0" y="250.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c5" value="(0,1)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="287.0" y="682.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c6" value="(0,N)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="300.0" y="835.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c7" value="(0,N)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="395.0" y="735.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="c8" value="(1,1)" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="655.0" y="735.0" width="70" height="20" as="geometry"/></mxCell>
+<mxCell id="n_ext" value="Identificatore esterno: Accesso + quando" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="670.0" y="810.0" width="300" height="20" as="geometry"/></mxCell>
+<mxCell id="titolo" value="UrgenceFlow – Schema ristrutturato" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="30.0" y="18.0" width="300" height="24" as="geometry"/></mxCell>
+<mxCell id="n0" value="Vincoli e scelte di ristrutturazione" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="680.0" y="870.0" width="600" height="20" as="geometry"/></mxCell>
+<mxCell id="n1" value="• ruolo ∈ {MEDICO, INFERMIERE}" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="680.0" y="895.0" width="600" height="20" as="geometry"/></mxCell>
+<mxCell id="n2" value="• SEGUITO_DA coinvolge solo Personale con ruolo = MEDICO" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="680.0" y="918.0" width="600" height="20" as="geometry"/></mxCell>
+<mxCell id="n3" value="• specializzazione e maxPazienti solo per i medici, area solo per gli infermieri" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="680.0" y="941.0" width="600" height="20" as="geometry"/></mxCell>
+<mxCell id="n4" value="• Persona: accorpata nelle figlie (Paziente, Personale)" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="680.0" y="964.0" width="600" height="20" as="geometry"/></mxCell>
+<mxCell id="n5" value="• Medico e Infermiere: accorpati in Personale (attributo ruolo)" style="text;html=1;align=left;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="680.0" y="987.0" width="600" height="20" as="geometry"/></mxCell>
+<mxCell id="e_p_cf" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="p_cf" target="paziente"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_p_nome" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="p_nome" target="paziente"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_p_cognome" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="p_cognome" target="paziente"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_p_nascita" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="p_nascita" target="paziente"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_p_tel" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="p_tel" target="paziente"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_p_sesso" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="p_sesso" target="paziente"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_p_indirizzo" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="p_indirizzo" target="paziente"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_cf" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_cf" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_nome" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_nome" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_cognome" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_cognome" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_nascita" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_nascita" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_tel" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_tel" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_matricola" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_matricola" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_turno" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_turno" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_ruolo" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_ruolo" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_spec" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_spec" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_maxp" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_maxp" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_s_area" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="s_area" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_id" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="id" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_arrivo" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="arrivo" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_modalita" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="modalita" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_sintomo" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="sintomo" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_note" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="note" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_presa" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="presa" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_dimissione" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="dimissione" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_esito" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="esito" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_codtriage" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="codtriage" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_statoacc" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="statoacc" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="paziente" target="effettua"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="effettua" target="accesso"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="accesso" target="seguito"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="seguito" target="personale"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="accesso" target="occupa"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="occupa" target="box"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_codbox" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="codbox" target="box"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_tipo" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="tipo" target="box"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_statobox" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="statobox" target="box"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="l7" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="accesso" target="havar"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="400" y="760"/></Array></mxGeometry></mxCell>
+<mxCell id="l8" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="havar" target="variazione"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_quando" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="quando" target="variazione"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_da" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="da" target="variazione"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="e_a" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a" target="variazione"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+</root></mxGraphModel></diagram></mxfile>

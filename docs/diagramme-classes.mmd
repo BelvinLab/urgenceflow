@@ -1,0 +1,175 @@
+---
+title: UrgenceFlow – package it.urgence.model (aggiornato al 4 dicembre 2026)
+---
+classDiagram
+    direction TB
+
+    class Persona {
+        <<abstract>>
+        -String codiceFiscale
+        -String nome
+        -String cognome
+        -LocalDate dataNascita
+        -String telefono
+        #Persona(codiceFiscale, nome, cognome, dataNascita, telefono)
+        +getEta() int
+        +getNomeCompleto() String
+        +equals(Object) boolean
+        +hashCode() int
+    }
+
+    class Paziente {
+        -char sesso
+        -String indirizzo
+        -List~Accesso~ storicoAccessi
+        +aggiungiAccesso(Accesso) void
+        +getStoricoAccessi() List~Accesso~
+        +haAccessoInCorso() boolean
+    }
+
+    class Personale {
+        <<abstract>>
+        -String matricola
+        -Turno turno
+        +getRuolo()* String
+    }
+
+    class Medico {
+        -String specializzazione
+        -int maxPazienti = 3
+        -List~Accesso~ accessiInCarico
+        +isDisponibile() boolean
+        +assegna(Accesso) void
+        +rilascia(Accesso) void
+        +getCarico() int
+        +getRuolo() String
+    }
+
+    class Infermiere {
+        -String area
+        +getRuolo() String
+    }
+
+    class Box {
+        -String codice
+        -TipoBox tipo
+        -StatoBox stato
+        -Accesso accessoCorrente
+        +isLibero() boolean
+        +occupa(Accesso) void
+        +libera() void
+        +segnaPulito() void
+    }
+
+    class Accesso {
+        -int id
+        -Paziente paziente
+        -LocalDateTime arrivo
+        -ModalitaArrivo modalitaArrivo
+        -String sintomo
+        -String note
+        -CodiceTriage codice
+        -StatoAccesso stato
+        -Box box
+        -Medico medico
+        -LocalDateTime presaInCarico
+        -LocalDateTime dimissione
+        -Esito esito
+        -List~VariazioneTriage~ storicoTriage
+        +Accesso(codice, paziente, arrivo, modalitaArrivo, sintomo)
+        +assegnaId(int) void
+        +rivaluta(CodiceTriage, LocalDateTime ora) void
+        +prendiInCarico(Box, Medico, LocalDateTime ora) void
+        +dimetti(Esito, LocalDateTime ora) void
+        +getAttesaMinuti(LocalDateTime ora) long
+        +getMinutiDiRitardo(LocalDateTime ora) long
+        +isOltreAttesaMassima(LocalDateTime ora) boolean
+        +compareTo(Accesso) int
+    }
+
+    class VariazioneTriage {
+        <<record>>
+        LocalDateTime quando
+        CodiceTriage da
+        CodiceTriage a
+    }
+
+    class ArchivioDati {
+        <<record>>
+        List~Paziente~ pazienti
+        List~Personale~ personale
+        List~Box~ box
+        List~Accesso~ inCoda
+        List~Accesso~ inCarico
+        List~Accesso~ conclusi
+    }
+
+    class Comparable~Accesso~ {
+        <<interface>>
+        +compareTo(Accesso) int
+    }
+
+    class CodiceTriage {
+        <<enumeration>>
+        ROSSO
+        ARANCIONE
+        AZZURRO
+        VERDE
+        BIANCO
+        -int livello
+        -int attesaMassimaMinuti
+        -String etichetta
+    }
+
+    class StatoAccesso {
+        <<enumeration>>
+        IN_ATTESA
+        IN_CARICO
+        CONCLUSO
+    }
+
+    class Esito {
+        <<enumeration>>
+        DOMICILIO
+        RICOVERO
+        TRASFERIMENTO
+        ALLONTANAMENTO
+    }
+
+    class ModalitaArrivo {
+        <<enumeration>>
+        AUTONOMO
+        AMBULANZA
+    }
+
+    class TipoBox {
+        <<enumeration>>
+        VISITA
+        OSSERVAZIONE
+        RIANIMAZIONE
+    }
+
+    class StatoBox {
+        <<enumeration>>
+        LIBERO
+        OCCUPATO
+        IN_PULIZIA
+    }
+
+    class Turno {
+        <<enumeration>>
+        MATTINA
+        POMERIGGIO
+        NOTTE
+    }
+
+    Persona <|-- Paziente
+    Persona <|-- Personale
+    Personale <|-- Medico
+    Personale <|-- Infermiere
+    Comparable~Accesso~ <|.. Accesso
+
+    Paziente "1" -- "0..*" Accesso : storico
+    Accesso "0..*" --> "0..1" Box : occupa
+    Accesso "0..3" --> "0..1" Medico : seguito da
+    Accesso "1" *-- "0..*" VariazioneTriage : storicoTriage
